@@ -198,7 +198,7 @@ Default is **Strict** to prevent silent corruption. Applications can choose more
 - "Unmappable byte detected" - Byte cannot be decoded with current encoding
 - "Invalid character in field" - Character cannot be encoded back to CP437
 
-**Solution:** Check validation report for specific issues. Consider using [Lenient mode](VALIDATION_MODES.md) for packets with encoding variations.
+**Solution:** Check validation report for specific issues. Consider using [Lenient mode](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) for packets with encoding variations.
 
 ### Round-Trip Failures
 
