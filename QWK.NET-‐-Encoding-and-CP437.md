@@ -256,6 +256,6 @@ Default is **Strict** to prevent silent corruption. Applications can choose more
 
 ## Further Reading
 
-- [Validation Modes](VALIDATION_MODES.md) - How validation modes handle encoding issues
-- [QWK Format Notes](QWK_FORMAT_NOTES.md) - Real-world encoding variations and quirks
-- [API Overview](../docs/API_OVERVIEW.md) - Encoding-related API methods and options
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - How validation modes handle encoding issues
+- [QWK Format Notes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Format-Notes) - Real-world encoding variations and quirks
+- [API Overview](https://github.com/57951/QwkNet/blob/main/docs/api-overview.md) - Encoding-related API methods and options
