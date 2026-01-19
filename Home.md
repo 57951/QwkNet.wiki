@@ -24,7 +24,7 @@ Deep dives into QWK and QWKE file structure and real-world behaviour:
 
 - [QWK Packet Reference](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Packet-Reference)
 - [QWK Format Notes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Format-Notes)
-- [QWKE Format Observations](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWKE-Observations)
+- [QWKE Observations](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWKE-Observations)
 - [CONTROL.DAT Primer](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-CONTROL.DAT-Primer)
 - [Index Files (.NDX)](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-.NDX-Files-%E2%80%90-A-Primer)
 
