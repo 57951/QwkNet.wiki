@@ -10,11 +10,11 @@ This content is intended for developers who need a deeper understanding of QWK, 
 
 If you are new to QWK.NET or are diagnosing unexpected behaviour, begin with these pages:
 
-- [Validation Modes](VALIDATION_MODES.md)
-- [QWK Format Notes](QWK_FORMAT_NOTES.md)
-- [Encoding and CP437](ENCODING_AND_CP437.md)
-- [Troubleshooting](TROUBLESHOOTING.md)
-- [Frequently Asked Questions](FAQ.md)
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes)
+- [QWK Format Observations](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Format-Observations)
+- [Encoding and CP437](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Encoding-and-CP437)
+- [Troubleshooting](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Troubleshooting)
+- [Frequently Asked Questions](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-FAQ)
 
 ---
 
@@ -22,10 +22,11 @@ If you are new to QWK.NET or are diagnosing unexpected behaviour, begin with the
 
 Deep dives into QWK and QWKE file structure and real-world behaviour:
 
-- [QWK Format Notes](QWK_FORMAT_NOTES.md)
-- [QWKE Format Notes](QWKE_FORMAT_NOTES.md)
-- [CONTROL.DAT Specification](CONTROL_DAT_SPECIFICATION.md)
-- [Index Files (.NDX)](INDEX_FILES_NDX.md)
+- [QWK Packet Reference](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Packet-Reference)
+- [QWK Format Notes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Format-Notes)
+- [QWKE Format Observations](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWKE-Observations)
+- [CONTROL.DAT Primer](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-CONTROL.DAT-Primer)
+- [Index Files (.NDX)](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-.NDX-Files-%E2%80%90-A-Primer)
 
 ---
 
@@ -33,8 +34,8 @@ Deep dives into QWK and QWKE file structure and real-world behaviour:
 
 How QWK.NET validates packets and handles malformed or non-standard data:
 
-- [Validation Modes](VALIDATION_MODES.md)
-- [Frequently Asked Questions](FAQ.md)
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes)
+- [Frequently Asked Questions](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-FAQ)
 
 ---
 
@@ -42,9 +43,9 @@ How QWK.NET validates packets and handles malformed or non-standard data:
 
 Character encoding, line terminators, and display considerations:
 
-- [Encoding and CP437](ENCODING_AND_CP437.md)
-- [Console Encoding Advice](CONSOLE_ENCODING.md)
-- [Backtick-Escaped ANSI Codes](BACKTICK_ESCAPED_ANSI.md)
+- [Encoding and CP437](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Encoding-and-CP437)
+- [Console Encoding Advice](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Console-Encoding-Advice)
+- [Backtick-Escaped ANSI Codes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Backtick%E2%80%90Escaped-ANSI)
 
 ---
 
@@ -52,7 +53,7 @@ Character encoding, line terminators, and display considerations:
 
 Message ordering, index files, and offset handling:
 
-- [Index Files (.NDX)](INDEX_FILES_NDX.md)
+- [Index Files (.NDX)](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-.NDX-Files-%E2%80%90-A-Primer)
 
 ---
 
@@ -60,9 +61,9 @@ Message ordering, index files, and offset handling:
 
 Diagnosing issues and understanding common questions:
 
-- [Troubleshooting](TROUBLESHOOTING.md)
-- [Frequently Asked Questions](FAQ.md)
-- [Glossary](GLOSSARY.md)
+- [Troubleshooting](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Troubleshooting)
+- [Frequently Asked Questions](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-FAQ)
+- [Glossary](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Glossary)
 
 ---
 
@@ -70,5 +71,5 @@ Diagnosing issues and understanding common questions:
 
 For API-level documentation and architectural details, see:
 
-- [`/docs`](../docs/) — API overview, architecture, compatibility, and packaging
-- [`/docs/getting-started.md`](/docs/getting-started.md) — Guided first-success path
+- [`/docs`](https://github.com/57951/QwkNet/tree/main/docs) — API overview, architecture, compatibility, and packaging
+- [`/docs/getting-started.md`](https://github.com/57951/QwkNet/tree/main/docs/getting-started.md) — Guided first-success path
