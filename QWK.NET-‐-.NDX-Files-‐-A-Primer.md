@@ -275,6 +275,6 @@ These situations are expected and produce no warnings:
 
 ## Further Reading
 
-- [QWK Format Notes](QWK_FORMAT_NOTES.md) - Real-world index file quirks and variations
-- [Validation Modes](VALIDATION_MODES.md) - How validation modes handle index issues
-- [API Overview](../docs/API_OVERVIEW.md) - Index file API methods and usage
+- [QWK Format Observations](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Format-Observations) - Real-world index file quirks and variations
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - How validation modes handle index issues
+- [API Overview](https://github.com/57951/QwkNet/blob/main/docs/api-overview.md) - Index file API methods and usage
