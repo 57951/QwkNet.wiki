@@ -206,5 +206,5 @@ All modes (except Strict, which throws immediately) accumulate validation issues
 
 ## Further Reading
 
-- [API Overview](https://github.com/57951/QwkNet/blob/main/docs/api-overview.md) - High-level API map and typical workflows
-- [Library README](https://github.com/57951/QwkNet/blob/main/src/QwkNet/README.md) - Usage guide and key concepts
+- [API Overview](../docs/API_OVERVIEW.md) - High-level API map and typical workflows
+- [Library README](../src/QwkNet/README.md) - Usage guide and key concepts
