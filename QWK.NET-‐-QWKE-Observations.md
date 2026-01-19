@@ -245,7 +245,7 @@ Subject: Re: Very long subject line that exceeds 25 characters
 **QWK.NET Handling:**
 - Uses CP437 encoding for all extension files
 - Extended ASCII characters preserved correctly
-- See [ENCODING_AND_CP437.md](ENCODING_AND_CP437.md) for details
+- See [Encoding and CP437](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Encoding-and-CP437) for details
 
 ## How QWK.NET Handles QWKE Features
 
@@ -293,7 +293,7 @@ Subject: Re: Very long subject line that exceeds 25 characters
 - Kludge parsing is permissive
 - Invalid kludge format doesn't prevent message parsing
 - Missing kludges don't cause errors
-- See [Validation Modes](VALIDATION_MODES.md) for validation behaviour
+- See [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) for validation behaviour
 
 ## When to Expect Warnings
 
@@ -311,7 +311,7 @@ Subject: Re: Very long subject line that exceeds 25 characters
 - **Encoding problems** - Extended ASCII may display incorrectly if wrong encoding used
 - **Line ending issues** - Rare, but mixed endings may cause parsing problems
 
-See [Validation Modes](VALIDATION_MODES.md) for how validation modes handle QWKE-specific issues.
+See [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) for how validation modes handle QWKE-specific issues.
 
 ## Best Practices
 
@@ -335,7 +335,7 @@ See [Validation Modes](VALIDATION_MODES.md) for how validation modes handle QWKE
 
 ## Further Reading
 
-- [QWK Format Notes](QWK_FORMAT_NOTES.md) - General QWK format variations and quirks
-- [Validation Modes](VALIDATION_MODES.md) - How validation modes handle QWKE features
-- [ENCODING_AND_CP437.md](ENCODING_AND_CP437.md) - Character encoding in QWKE files
-- [API Overview](../docs/API_OVERVIEW.md) - QWKE-related API methods and usage
+- [QWK Format Observations](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Format-Observations) - General QWK format variations and quirks
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - How validation modes handle QWKE features
+- [Encoding and CP437](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Encoding-and-CP437) - Character encoding in QWKE files
+- [API Overview](https://github.com/57951/QwkNet/blob/main/docs/api-overview.md) - QWKE-related API methods and usage
