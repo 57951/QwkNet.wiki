@@ -16,8 +16,8 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - If packet works in Lenient mode (indicates format variation, not corruption)
 
 **Where to Read Next:**
-- [Validation Modes](VALIDATION_MODES.md) - How Strict mode differs from Lenient
-- [QWK Format Notes](QWK_FORMAT_NOTES.md) - Common format variations that cause Strict mode failures
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - How Strict mode differs from Lenient
+- [QWK Format Notes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Format-Notes) - Common format variations that cause Strict mode failures
 
 ### Packet Fails to Open
 
@@ -32,8 +32,8 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - Try Salvage mode for corrupted archives
 
 **Where to Read Next:**
-- [API Overview](../docs/API_OVERVIEW.md) - Supported archive formats and entry points
-- [Validation Modes](VALIDATION_MODES.md) - Salvage mode for damaged packets
+- [API Overview](https://github.com/57951/QwkNet/blob/main/docs/api-overview.md) - Supported archive formats and entry points
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - Salvage mode for damaged packets
 
 ### Messages Not Parsing
 
@@ -47,8 +47,8 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - `MESSAGES.DAT` file size matches expected content
 
 **Where to Read Next:**
-- [Validation Modes](VALIDATION_MODES.md) - How validation modes handle malformed messages
-- [QWK Format Notes](QWK_FORMAT_NOTES.md) - Message header variations and quirks
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - How validation modes handle malformed messages
+- [QWK Format Observations](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Format-Observations) - Message header variations and quirks
 
 ## Validation Warnings and Errors
 
@@ -64,8 +64,8 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - If packet data is still usable despite warnings
 
 **Where to Read Next:**
-- [Validation Modes](VALIDATION_MODES.md) - When warnings are normal vs problematic
-- [QWK Format Notes](QWK_FORMAT_NOTES.md) - Common scenarios producing warnings
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - When warnings are normal vs problematic
+- [QWK Format Observations](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Format-Notes) - Message header variations and quirks
 
 ### Validation Errors in Lenient Mode
 
@@ -79,8 +79,8 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - If Salvage mode recovers more data
 
 **Where to Read Next:**
-- [Validation Modes](VALIDATION_MODES.md) - Error vs warning distinction
-- [INDEX_FILES_NDX.md](INDEX_FILES_NDX.md) - Index-related errors
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - Error vs warning distinction
+- [INDEX_FILES_NDX.md](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-.NDX-Files-%E2%80%90-A-Primer) - Index-related errors
 
 ### Unexpected Validation Failures
 
@@ -94,8 +94,8 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - Whether packet works correctly in Lenient mode
 
 **Where to Read Next:**
-- [Validation Modes](VALIDATION_MODES.md) - Choosing the right validation mode
-- [QWK_FORMAT_NOTES.md](QWK_FORMAT_NOTES.md) - Format variations that may cause validation issues
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - Choosing the right validation mode
+- [QWK Format Observations](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Format-Observations) - Format variations that may cause validation issues
 
 ## Encoding-Related Display Issues
 
@@ -111,7 +111,7 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - Console or display system encoding settings
 
 **Where to Read Next:**
-- [ENCODING_AND_CP437.md](ENCODING_AND_CP437.md) - Encoding symptoms and solutions
+- [Encoding and CP437](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Encoding-and-CP437) - Encoding symptoms and solutions
 
 ### Accented Characters Wrong
 
@@ -125,7 +125,7 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - Whether issue occurs during reading or display
 
 **Where to Read Next:**
-- [ENCODING_AND_CP437.md](ENCODING_AND_CP437.md) - Accented character handling
+- [Encoding and CP437](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Encoding-and-CP437) - Accented character handling
 
 ### Line Breaks Not Working
 
@@ -139,8 +139,8 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - Raw text content for 0xE3 terminators
 
 **Where to Read Next:**
-- [ENCODING_AND_CP437.md](ENCODING_AND_CP437.md) - Line ending handling
-- [API Overview](../docs/API_OVERVIEW.md) - Message body API
+- [Encoding and CP437](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Encoding-and-CP437) - Line ending handling
+- [API Overview](https://github.com/57951/QwkNet/blob/main/docs/api-overview.md) - Message body API
 
 ## Index-Related Message Ordering Problems
 
@@ -156,8 +156,8 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - If index file matches current `MESSAGES.DAT` content
 
 **Where to Read Next:**
-- [INDEX_FILES_NDX.md](INDEX_FILES_NDX.md) - Index file problems and solutions
-- [Validation Modes](VALIDATION_MODES.md) - How validation handles index issues
+- [Index Files (.NDX)](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-.NDX-Files-%E2%80%90-A-Primer) - Index file problems and solutions
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - How validation handles index issues
 
 ### Missing Messages
 
@@ -171,8 +171,8 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - Index file entry count vs actual message count
 
 **Where to Read Next:**
-- [INDEX_FILES_NDX.md](INDEX_FILES_NDX.md) - Incorrect entry count problems
-- [Validation Modes](VALIDATION_MODES.md) - Index validation behaviour
+- [Index Files (.NDX)](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-.NDX-Files-%E2%80%90-A-Primer) - Incorrect entry count problems
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - Index validation behaviour
 
 ### Index File Errors
 
@@ -186,8 +186,8 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - Whether sequential enumeration works as fallback
 
 **Where to Read Next:**
-- [INDEX_FILES_NDX.md](INDEX_FILES_NDX.md) - Common index file problems
-- [Validation Modes](VALIDATION_MODES.md) - Index error handling
+- [Index Files (.NDX)](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-.NDX-Files-%E2%80%90-A-Primer) - Common index file problems
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - Index error handling
 
 ## Unexpected Packet Contents
 
@@ -203,8 +203,8 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - Validation mode used (Strict vs Lenient)
 
 **Where to Read Next:**
-- [QWK_FORMAT_NOTES.md](QWK_FORMAT_NOTES.md) - Empty or missing fields
-- [Validation Modes](VALIDATION_MODES.md) - Default value handling
+- [Index Files (.NDX)](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-.NDX-Files-%E2%80%90-A-Primer) - Empty or missing fields
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - Default value handling
 
 ### Unexpected Conference Numbers
 
@@ -218,7 +218,8 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - Validation report for conference-related warnings
 
 **Where to Read Next:**
-- [QWK_FORMAT_NOTES.md](QWK_FORMAT_NOTES.md) - Conference number gaps
+- [QWK Format Observations](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Format-Observations) - Conference number gaps
+- [QWK Format Notes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Format-Notes) - Variations
 
 ### QWKE Features Not Detected
 
@@ -232,8 +233,8 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - Archive file listing for extension files
 
 **Where to Read Next:**
-- [QWKE_FORMAT_NOTES.md](QWKE_FORMAT_NOTES.md) - QWKE feature detection and parsing
-- [API Overview](../docs/API_OVERVIEW.md) - QWKE API usage
+- [QWKE Observations](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWKE-Observations) - QWKE feature detection and parsing
+- [API Overview](https://github.com/57951/QwkNet/blob/main/docs/api-overview.md) - QWKE API usage
 
 ### Date Fields Show MinValue
 
@@ -247,8 +248,8 @@ This guide helps diagnose and resolve common issues when working with QWK.NET. F
 - Whether date format is supported variant
 
 **Where to Read Next:**
-- [QWK_FORMAT_NOTES.md](QWK_FORMAT_NOTES.md) - Date format variations
-- [Validation Modes](VALIDATION_MODES.md) - Date handling in different modes
+- [QWK Format Observations](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Format-Observations) - Date format variations
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - Date handling in different modes
 
 ## General Debugging Tips
 
@@ -283,9 +284,9 @@ When debugging, access raw properties to see original bytes:
 
 ## Further Reading
 
-- [Validation Modes](VALIDATION_MODES.md) - Complete validation mode reference
-- [QWK Format Notes](QWK_FORMAT_NOTES.md) - Real-world format variations
-- [ENCODING_AND_CP437.md](ENCODING_AND_CP437.md) - Encoding troubleshooting
-- [INDEX_FILES_NDX.md](INDEX_FILES_NDX.md) - Index file problems
-- [QWKE_FORMAT_NOTES.md](QWKE_FORMAT_NOTES.md) - QWKE-specific issues
-- [API Overview](../docs/API_OVERVIEW.md) - API reference and examples
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - Complete validation mode reference
+- [QWK Format Observations](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWK-Format-Observations) - Real-world format variations
+- [Encoding and CP437](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Encoding-and-CP437) - Encoding troubleshooting
+- [Index Files (.NDX)](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-.NDX-Files-%E2%80%90-A-Primer) - Index file problems
+- [QWKE Observations](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-QWKE-Observations) - QWKE-specific issues
+- [API Overview](https://github.com/57951/QwkNet/blob/main/docs/api-overview.md) - API reference and examples
