@@ -232,7 +232,7 @@ Default is **Strict** to prevent silent corruption. Applications can choose more
 
 2. **Transfer Errors:** Incomplete file transfers or network errors
    - **Impact:** Truncated messages, missing line terminators
-   - **QWK.NET:** [Salvage mode](VALIDATION_MODES.md) attempts recovery
+   - **QWK.NET:** [Salvage mode](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) attempts recovery
 
 ## Best Practices
 
