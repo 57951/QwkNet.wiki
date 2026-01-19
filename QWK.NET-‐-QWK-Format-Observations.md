@@ -283,7 +283,7 @@ Even when handling format variations, the library preserves the original data st
 
 ## Further Reading
 
-- [Validation Modes](VALIDATION_MODES.md) - How Strict, Lenient, and Salvage modes handle these variations
-- [TROUBLESHOOTING.md](TROUBLESHOOTING.md) - Solutions for common problems
-- [ENCODING_AND_CP437.md](ENCODING_AND_CP437.md) - Details on character encoding handling
-- [INDEX_FILES_NDX.md](INDEX_FILES_NDX.md) - Index file structure and MSBIN format details
+- [Validation Modes](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Validation-Modes) - How Strict, Lenient, and Salvage modes handle these variations
+- [Troubleshooting](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Troubleshooting) - Solutions for common problems
+- [Encoding and CP437](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Encoding-and-CP437) - Details on character encoding handling
+- [Index Files (.NDX)](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-.NDX-Files-%E2%80%90-A-Primer) - Index file structure and MSBIN format details
