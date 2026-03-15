@@ -16,7 +16,7 @@ If you are new to QWK.NET or are diagnosing unexpected behaviour, begin with the
 - [Troubleshooting](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-Troubleshooting)
 - [Frequently Asked Questions](https://github.com/57951/QwkNet/wiki/QWK.NET-%E2%80%90-FAQ)
 
-[What's New in 1.6.0](https://github.com/57951/QwkNet/wiki/What's-New-in-1.6.0)
+Latest Changes: [What's New in 1.6.0](https://github.com/57951/QwkNet/wiki/What's-New-in-1.6.0)
 
 ---
 
